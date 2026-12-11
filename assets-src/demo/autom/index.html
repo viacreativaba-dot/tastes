@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>AUTOM · AI workflow automation · PasteTaste demo</title>
+<link rel="stylesheet" href="../../tastes/autom/fonts/fonts.css"><link rel="stylesheet" href="demo.css"><style>html,body{margin:0}</style></head>
+<body><div id="root"></div><script src="demo.js"></script><script>
+  // The bundle mounts asynchronously; signal the parent after the first commit.
+  const demoRoot = document.getElementById('root');
+  const demoReady = new MutationObserver(() => {
+    if (!demoRoot.firstElementChild) return;
+    demoReady.disconnect();
+    parent.postMessage('pastetaste:demo-ready', '*');
+  });
+  if (demoRoot.firstElementChild) parent.postMessage('pastetaste:demo-ready', '*');
+  else demoReady.observe(demoRoot, { childList: true });
+</script></body></html>

@@ -1,0 +1,35 @@
+{
+  "brand": {
+    "name": "AUTOM"
+  },
+  "note": "This page has no JSON content layer: the copy is TypeScript. Edit components/pastetaste/autom/data.ts (9 exports) and the few headings written directly in the components.",
+  "files": {
+    "data": "components/pastetaste/autom/data.ts",
+    "components": [
+      "components/pastetaste/autom/autom.tsx",
+      "components/pastetaste/autom/parts.tsx",
+      "components/pastetaste/autom/hero.tsx",
+      "components/pastetaste/autom/calc.tsx",
+      "components/pastetaste/autom/pricing.tsx",
+      "components/pastetaste/autom/workflows.tsx",
+      "components/pastetaste/autom/process.tsx",
+      "components/pastetaste/autom/results.tsx",
+      "components/pastetaste/autom/hook.tsx",
+      "components/pastetaste/autom/footer.tsx",
+      "components/pastetaste/autom/scrollui.tsx",
+      "components/pastetaste/autom/loader.tsx",
+      "components/pastetaste/autom/reveal.tsx"
+    ]
+  },
+  "exports": [
+    "BRAND (name, email, phone, address)",
+    "CASES (4 entries: n, suffix, label, client, text)",
+    "FAQ (6 entries: q, a)",
+    "NAV (6 entries: href, label)",
+    "PLANS (2 entries: key, name, tag, price, setup, lead, items, cta)",
+    "SLOTS (5 strings)",
+    "STEPS (4 entries: n, title, text, time)",
+    "TOPICS (5 strings)",
+    "WORKFLOWS (4 entries: icon, title, text, saves, items)"
+  ]
+}

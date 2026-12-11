@@ -1,0 +1,16 @@
+/* Generated from tokens.json by scripts/page-items.mjs. Reference copy of what the page applies as an inline style. */
+.km, .krumm-tokens {
+  --km-color-paper: #f5f4f0;
+  --km-color-ink: #0e0e0e;
+  --km-color-red: #e5322a;
+  --km-color-grey: #8c8a84;
+  --km-color-line: #d9d6cf;
+  --km-color-ph: #cdcbc5;
+  --km-color-ink2: #1b1b1a;
+  --km-font-face: var(--km-face), "Helvetica Neue", Arial, sans-serif;
+  --km-space-gut: clamp(16px, 1.67vw, 28px);
+  --km-space-hh: 62px;
+  --km-motion-easing-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --km-motion-easing-ease: cubic-bezier(0.45, 0, 0.15, 1);
+  --km-motion-easing-boing: cubic-bezier(0.34, 1.56, 0.64, 1);
+}

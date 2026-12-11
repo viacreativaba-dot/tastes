@@ -1,0 +1,31 @@
+{
+  "brand": {
+    "name": "Vedra"
+  },
+  "note": "This page has no JSON content layer: the copy is TypeScript. Edit components/pastetaste/aveline/data.ts (15 exports) and the few headings written directly in the components.",
+  "files": {
+    "data": "components/pastetaste/aveline/data.ts",
+    "components": [
+      "components/pastetaste/aveline/vedra.tsx",
+      "components/pastetaste/aveline/booking.tsx",
+      "components/pastetaste/aveline/scrollui.tsx"
+    ]
+  },
+  "exports": [
+    "BRAND (name, tag, email, phone, address)",
+    "BREAKFAST_PP",
+    "FAQ (6 entries: q, a)",
+    "FEATURED (3 strings)",
+    "FOOT (cols)",
+    "IMG (text, 10 chars)",
+    "NAV (4 entries: label, href)",
+    "PARTNERS (6 strings)",
+    "PHOTOS (hero, night, fjord, cabin, island, infinity, boat, hiker, hiker2, balcony)",
+    "PROPERTIES (7 entries: id, name, place, country, rating, reviews, from, img, alt, pitch, tags, rooms)",
+    "QUOTES (3 entries: q, body, name, where, ini)",
+    "STORY (label, statement, body, stats)",
+    "STRIP (5 strings)",
+    "TAX_PER_ADULT_NIGHT",
+    "img"
+  ]
+}

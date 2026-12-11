@@ -1,0 +1,33 @@
+{
+  "brand": {
+    "name": "KURO"
+  },
+  "note": "This page has no JSON content layer: the copy is TypeScript. Edit components/pastetaste/kuro/data.ts (19 exports) and the few headings written directly in the components.",
+  "files": {
+    "data": "components/pastetaste/kuro/data.ts",
+    "components": [
+      "components/pastetaste/kuro/kuro.tsx"
+    ]
+  },
+  "exports": [
+    "BAR (Espresso, Filter, Milk)",
+    "BAR_TABS (3 strings)",
+    "CAFES (3 entries: id, name, area, phone, note, hours)",
+    "COFFEES (8 entries: id, name, origin, farm, process, roast, tastes, notes, alt, price, bag, tag)",
+    "DAY_NAMES (7 strings)",
+    "DRINKS (5 entries: id, name, cup, tint, dot, scale, coffee, bar, text)",
+    "FAQ (6 entries: 0, 1)",
+    "FREE_FROM",
+    "FREQ (3 entries: id, label, days, off)",
+    "GRINDS (5 entries: id, label, hint)",
+    "GUIDES (4 entries: id, name, blurb, ratio, grind, temp, time, steps)",
+    "HERO_PROPS (9 entries: src, w, pos)",
+    "QUOTES (3 entries: who, role, av, text)",
+    "ROASTS (5 strings)",
+    "ROAST_COLOR (5 strings)",
+    "SHIP",
+    "SIZES (3 entries: id, label, mult)",
+    "STATS (4 entries: 0, 1)",
+    "TASTES (6 strings)"
+  ]
+}

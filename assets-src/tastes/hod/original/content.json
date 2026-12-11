@@ -1,0 +1,32 @@
+{
+  "brand": {
+    "name": "hod"
+  },
+  "note": "This page has no JSON content layer: the copy is TypeScript. Edit components/pastetaste/hod/data.ts (18 exports) and the few headings written directly in the components.",
+  "files": {
+    "data": "components/pastetaste/hod/data.ts",
+    "components": [
+      "components/pastetaste/hod/hod.tsx"
+    ]
+  },
+  "exports": [
+    "AWARDS (5 entries: y, a, p)",
+    "BUDGETS (5 strings)",
+    "FIRM (name, full, founded, street, floor, city, phone, tel, studio, budget, press, jobs, hours)",
+    "IMG (text, 6 chars)",
+    "KINDS (4 strings)",
+    "NAV (6 entries: id, label)",
+    "PARTNERS (3 entries: name, role, mail, img, since, note)",
+    "PROJECTS (6 entries: id, no, name, place, kind, year, status, client, area, lead, team, img, pos, summary, body, scope)",
+    "QUOTE (text, who)",
+    "ROSTER (12 entries: name, role)",
+    "SERVICES (6 entries: n, t, img)",
+    "SOCIALS (4 entries: id, label, href)",
+    "STATS (4 entries: v, l)",
+    "SUBJECTS (5 strings)",
+    "TIMELINE (6 entries: y, t)",
+    "VALUES (3 entries: k, lead, body)",
+    "VALUE_IMG (3 strings)",
+    "VALUE_WORD (3 strings)"
+  ]
+}

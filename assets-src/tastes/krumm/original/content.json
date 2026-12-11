@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "Krumm"
+  },
+  "note": "This page has no JSON content layer: the copy is TypeScript. Edit components/pastetaste/krumm/data.ts (15 exports) and the few headings written directly in the components.",
+  "files": {
+    "data": "components/pastetaste/krumm/data.ts",
+    "components": [
+      "components/pastetaste/krumm/krumm.tsx",
+      "components/pastetaste/krumm/extras.tsx"
+    ]
+  },
+  "exports": [
+    "BUDGETS (4 strings)",
+    "CLIENTS (12 entries: name, s)",
+    "HERO_ROWS (wide, tall)",
+    "IMG (text, 8 chars)",
+    "INDEX (12 entries: no, project, client, disc, city, year, text, credits)",
+    "NAV (5 entries: id, l)",
+    "NEEDS (6 strings)",
+    "SERVICES (6 entries: key, name, line, items, time, from)",
+    "STATEMENT (text, 213 chars)",
+    "STATS (4 entries: n, l)",
+    "STUDIO (name, full, line, street, city, coords, email, jobs, phone, phoneHref, est, people)",
+    "TAGS (4 strings)",
+    "TEAM (6 entries: name, role, since)",
+    "WHEN (4 strings)",
+    "WORK (6 entries: id, a, b, client, year, tags, text, img, alt)"
+  ]
+}

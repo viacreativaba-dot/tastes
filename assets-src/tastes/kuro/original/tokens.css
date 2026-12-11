@@ -1,0 +1,14 @@
+/* Generated from tokens.json by scripts/page-items.mjs. Reference copy of what the page applies as an inline style. */
+.kr, .kuro-tokens {
+  --kr-color-paper: #f4f2ee;
+  --kr-color-paper2: #ebe8e2;
+  --kr-color-ink: #151311;
+  --kr-color-tan: #c2a17a;
+  --kr-color-tan2: #b08f68;
+  --kr-color-g1: #5f5d58;
+  --kr-color-g2: #9a9791;
+  --kr-color-g3: #cbc8c1;
+  --kr-space-pad: clamp(1.25rem, 6.25vw, 5.6rem);
+  --kr-font-disp: var(--kr-face), "Helvetica Neue", Arial, sans-serif;
+  --kr-font-mono: var(--kr-mono), ui-monospace, monospace;
+}

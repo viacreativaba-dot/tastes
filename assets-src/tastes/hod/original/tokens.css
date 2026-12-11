@@ -1,0 +1,13 @@
+/* Generated from tokens.json by scripts/page-items.mjs. Reference copy of what the page applies as an inline style. */
+.hd, .hod-tokens {
+  --hd-color-paper: #f4f2ee;
+  --hd-color-paper2: #ebe8e2;
+  --hd-color-ink: #111;
+  --hd-color-g1: #5f5d58;
+  --hd-color-g2: #9a9791;
+  --hd-color-g3: #cbc8c1;
+  --hd-color-red: #d52b2b;
+  --hd-space-pad: clamp(1.25rem, 6.25vw, 5.6rem);
+  --hd-font-disp: var(--hd-display), "Helvetica Neue", Arial, sans-serif;
+  --hd-font-txt: var(--hd-text), "Helvetica Neue", Arial, sans-serif;
+}

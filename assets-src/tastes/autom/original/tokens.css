@@ -1,0 +1,8 @@
+/* Generated from tokens.json by scripts/page-items.mjs. Reference copy of what the page applies as an inline style. */
+.au, .autom-tokens {
+  --au-color-ink: #111;
+  --au-color-mut: #8a8a8e;
+  --au-color-line: #e6e6e8;
+  --au-color-tray: #f1f1f2;
+  --au-font-font: var(--au-face), system-ui, sans-serif;
+}
